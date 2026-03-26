@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Website Structure Demo</title>
+
+<style>
+
+/* BASIC RESET */
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+/* HEADER */
+header{
+    background:#222;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+/* NAVBAR */
+nav{
+    background:#444;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* MAIN SECTION */
+.main{
+    display:flex;
+    padding:20px;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:25%;
+    background:#ddd;
+    padding:15px;
+}
+
+/* CONTENT AREA */
+.content{
+    width:75%;
+    padding:15px;
+}
+
+/* CARD STYLE */
+.card{
+    background:white;
+    padding:15px;
+    margin-bottom:15px;
+    border-left:5px solid #007BFF;
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>My Website</h1>
+<p>Basic Structure Layout</p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+<a href="#">Home</a>
+<a href="#">Unit 1</a>
+<a href="#">Unit 2</a>
+<a href="#">Unit 3</a>
+<a href="#">Unit 4</a>
+<a href="#">Unit 5</a>
+</nav>
+
+<!-- MAIN LAYOUT -->
+<div class="main">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h3>Menu</h3>
+        <ul>
+            <li>Introduction</li>
+            <li>Topics</li>
+            <li>Resources</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <div class="card">
+            <h2>Unit 1</h2>
+            <p>Basic introduction content goes here.</p>
+        </div>
+
+        <div class="card">
+            <h2>Unit 2</h2>
+            <p>Physical layer content summary.</p>
+        </div>
+
+        <div class="card">
+            <h2>Unit 3</h2>
+            <p>Networking technologies overview.</p>
+        </div>
+
+        <div class="card">
+            <h2>Unit 4</h2>
+            <p>Routing and transport concepts.</p>
+        </div>
+
+        <div class="card">
+            <h2>Unit 5</h2>
+            <p>Application layer and security topics.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+&copy; 2026 Demo Structure | Educational Purpose
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satya Pandey</title>
+</head>
+<body>
+    <h1><center>First webpage</center></h1>
+    <h2><b>First webpage</b></h2>
+    <h3><i>First webpage</i></h3>
+    <h4><strike>First webpage</strike></h4>
+    <h5><i>First webpage</i></h5>
+    <h6><u>First webpage</u></h6>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde nisi <del>suscipit</del> <ins>dolore</ins> nostrum, rerum, harum perspiciatis soluta voluptas quibusdam magni, quidem asperiores temporibus. Architecto iste praesentium modi esse ipsam natus.</p>
+    <p>H<sub>2</sub>O</p>
+    <p>5<sup>th</sup></p>
+    <p><marquee>Quantum University</marquee></p>
+    <a href="google.com" target="_blank">Google</a><br>
+    <img src="satya.jpg" alt="image"><br>
+    <table border="1" width="80%" cellpadding="10">
+        <tr>
+            <th>Name</th>
+            <th>Roll No.</th>
+            <th>Subject</th>
+        </tr>
+        <tr>
+            <td>Aditya</td>
+            <td>1</td>
+            <td>weddev</td>
+        </tr>
+    </table>
+</body>
